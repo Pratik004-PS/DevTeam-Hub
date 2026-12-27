@@ -2,6 +2,12 @@
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) project management and developer collaboration platform built with Vite, Tailwind CSS, Recharts, and JWT authentication.
 
+🚀 **Live Demo:** https://dev-team-hub.vercel.app
+
+**GitHub Repository:** https://github.com/Pratik004-PS/DevTeam-Hub
+
+**Backend API:** https://devteam-hub-api.onrender.com
+
 ---
 
 ## Project Overview
